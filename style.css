@@ -1,0 +1,47 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+img{
+    max-width: 100%;
+}
+header {
+    background-color: #ffffff;
+
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+.common-button{
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    padding: 10px 40px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+.nav-1 {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+ul li a {
+    text-decoration: none;
+    color: #575757;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    margin: auto;
+}
