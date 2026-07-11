@@ -153,16 +153,14 @@ nav {
 
 /* pricing Section start */
 
-.pricing-heading,
-h1 p {
+.pricing-heading, h1 p{
     text-align: center;
     margin-top: 80px;
     margin-bottom: 46px;
 
-
+    
 }
-
-.price-row {
+.price-row{
     width: 90%;
     max-width: 1100px;
     margin: auto;
@@ -171,7 +169,7 @@ h1 p {
     grid-gap: 20px;
 }
 
-.price-col {
+.price-col{
     background-color: white;
     padding: 10% 15%;
     border-radius: 10px;
@@ -179,73 +177,61 @@ h1 p {
     text-align: center;
     border: 1px solid #E5E7EB;
 }
-
-.card-color {
+.card-color{
     background-color: #0d1b2a;
 }
-
-.card-color-2 {
+.card-color-2{
     background-color: #f8f9fb;
 }
 
-.card-color-p {
+.card-color-p{
     color: #93c5fd;
 }
-
-.card-color,
-p ul li {
+.card-color, p ul li{
     color: white;
 }
-
-.price-col p {
+.price-col p{
     font-size: 13px;
     text-align: left;
     margin-bottom: 10px;
 }
-
-.price-col h3 {
+.price-col h3{
     font-size: 44px;
     text-align: left;
 }
-
-.price-col hr {
+.price-col hr{
     margin: 20px;
 }
-
-.price-col ul {
+.price-col ul{
     text-align: left;
     margin: 20px 0;
     font-size: 13px;
     list-style: none;
 }
-
 .price-col ul li {
     margin: 15px 0;
 
 }
 
-.price-col ul li::before {
+.price-col ul li::before{
     content: '\2022';
-    color: #60a5fa;
+    color:#60a5fa;
     font-weight: bold;
     margin-right: 8px;
 
 }
-
-.btn-1 {
+.btn-1{
     width: 100%;
     background: transparent;
     color: #1d4ed8;
-    border: 1px solid #1d4ed8;
-    ;
+    border: 1px solid #1d4ed8;;
     padding: 10px 40px;
     border-radius: 12px;
     font-weight: bold;
     font-size: 16px;
     cursor: pointer;
 }
-
-.btn-2 {
+.btn-2{
     width: 100%;
     background: #1d4ed8;
     color: white;
@@ -256,10 +242,9 @@ p ul li {
     font-size: 16px;
     cursor: pointer;
 }
-
-.btn-3 {
+.btn-3{
     width: 100%;
-    background: transparent;
+    background:transparent;
     color: #0D1B2A;
     border: 1px solid #0D1B2A;
     padding: 10px 40px;
@@ -269,38 +254,33 @@ p ul li {
     cursor: pointer;
 }
 
-.pricing-bold {
+.pricing-bold{
     color: #0d1b2a;
 }
-
-.pricing-light {
+.pricing-light{
     color: #888888;
 }
 
 /* footer section */
 
-footer {
+footer{
     margin-top: 100px;
     width: 100%;
     background-color: #0d1b2a;
     color: white;
 }
-
-.hero-footer {
+.hero-footer{
     margin: auto;
     padding: 20px 20px;
 }
-
 .hero-footer-1 {
     display: flex;
     gap: 28px;
 }
-
 .hero-footer-1 a {
     color: #FFFFFF;
     text-decoration: none;
 }
-
 .footer-1 {
     display: flex;
     justify-content: space-between;
@@ -318,18 +298,15 @@ footer img {
     text-align: right;
     padding: 5px;
 }
-
-footer a {
+footer a{
     text-align: right;
 }
-
 .social-icon {
     display: flex;
     justify-content: right;
     padding-right: 20px;
 }
-
-.social-icon a {
+.social-icon a{
     color: #fd6e0a;
     padding: 10px;
     background-color: white;
@@ -337,19 +314,17 @@ footer a {
     margin: 10px;
     border-radius: 50%;
 }
-
 .social-icon a i {
     font-size: 2em;
 }
 
 /* Let's try hover effect on social icon */
 
-.social-icon a:hover {
+.social-icon a:hover{
     background-color: #111;
     transition: 0.5s;
 }
-
-.social-icon a:hover i {
+.social-icon a:hover i{
     color: #fd6e0a;
     transition: 0.5s;
 }
