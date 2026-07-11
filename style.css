@@ -260,3 +260,71 @@ nav {
 .pricing-light{
     color: #888888;
 }
+
+/* footer section */
+
+footer{
+    margin-top: 100px;
+    width: 100%;
+    background-color: #0d1b2a;
+    color: white;
+}
+.hero-footer{
+    margin: auto;
+    padding: 20px 20px;
+}
+.hero-footer-1 {
+    display: flex;
+    gap: 28px;
+}
+.hero-footer-1 a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.footer-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    padding: 18px 48px;
+}
+
+footer img {
+    padding: 50px;
+}
+
+.social {
+    align-items: right;
+    text-align: right;
+    padding: 5px;
+}
+footer a{
+    text-align: right;
+}
+.social-icon {
+    display: flex;
+    justify-content: right;
+    padding-right: 20px;
+}
+.social-icon a{
+    color: #fd6e0a;
+    padding: 10px;
+    background-color: white;
+    text-decoration: none;
+    margin: 10px;
+    border-radius: 50%;
+}
+.social-icon a i {
+    font-size: 2em;
+}
+
+/* Let's try hover effect on social icon */
+
+.social-icon a:hover{
+    background-color: #111;
+    transition: 0.5s;
+}
+.social-icon a:hover i{
+    color: #fd6e0a;
+    transition: 0.5s;
+}
