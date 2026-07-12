@@ -1,0 +1,3 @@
+First of I add my ui picture. Then I type this prompt:-
+
+Check the footer top, and you can see the box, in the box you can see- "Something Missing? Generate a relevant section with AI" . I want to replace this box, and i want to add unique section relevant to the DevConf 2026 theme (e.g. Sponsors, Venue, FAQ, Newsletter Signup, Hackathon Details, Past Highlights, Job Board, etc.). Give me some hint for my project.
