@@ -425,4 +425,11 @@ footer a{
 .fa-arrow-right {
     cursor: pointer;
 }
+
+.hero-cards{
+    max-width: 1100px;
+    align-items: center;
+    
+}
+
 /* B-14 1st Assignment done */
